@@ -191,6 +191,13 @@ nav a[aria-current=page]{color:var(--heat);box-shadow:inset 0 -3px 0 var(--heat)
 .phimg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .phimg .photo{aspect-ratio:3/2}
 @media(max-width:820px){.phimg{grid-template-columns:1fr}}
+.links3{display:grid;gap:14px}
+.links3 a{position:relative;display:block;border-radius:12px;overflow:hidden;aspect-ratio:16/6;text-decoration:none;box-shadow:0 12px 30px -16px #00144580}
+.links3 img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.links3 a:hover img{transform:scale(1.04)}
+.links3 a::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#001445e6 0%,#00144599 45%,transparent 80%)}
+.links3 span{position:absolute;left:20px;top:50%;transform:translateY(-50%);z-index:1;color:#fff;font:700 20px/1.2 Archivo,sans-serif;font-stretch:112%;max-width:60%}
+.links3 b{color:#8fa8ff}
 .params{columns:2;column-gap:40px;margin:20px 0 0;padding-left:20px}
 .params li{margin-bottom:6px;break-inside:avoid}
 @media(max-width:820px){.entry{grid-template-columns:1fr}.teaser{grid-template-columns:1fr}.cv{grid-template-columns:1fr}.cv aside{position:static}.params{columns:1}}
@@ -253,10 +260,17 @@ nav a[aria-current=page]{color:var(--heat);box-shadow:inset 0 -3px 0 var(--heat)
   </div>
 </section>
 <section class="band multi">
-  <div class="wrap" style="display:block">
+  <div class="wrap">
+    <div>
     <h2>Expérience multitechnique</h2>
     <p class="lead" style="max-width:78ch">Ingénieur civil polytechnicien, Ir Nicolas Gouthière conçoit depuis 2015 l'ensemble des installations techniques des bâtiments : chaud et froid, ventilation et conditionnement d'air, énergies renouvelables, électricité basse, moyenne et haute tension, courants faibles, ascenseurs.</p>
     <p class="lead" style="max-width:78ch">Cette maîtrise de toutes les disciplines permet d'analyser un bâtiment comme un système complet, et d'identifier la cause réelle d'un dysfonctionnement, souvent située à l'interface entre deux installations.</p>
+    </div>
+    <div class="links3">
+      <a href="#techniques-speciales"><img src="hero.jpg" alt="" loading="lazy"><span>Techniques spéciales <b>→</b></span></a>
+      <a href="#energie"><img src="energie.jpg" alt="" loading="lazy"><span>Énergie <b>→</b></span></a>
+      <a href="#expertises"><img src="expertise.jpg" alt="" loading="lazy"><span>Expertises techniques et judiciaires <b>→</b></span></a>
+    </div>
   </div>
 </section>
 <section class="band">
@@ -307,7 +321,7 @@ nav a[aria-current=page]{color:var(--heat);box-shadow:inset 0 -3px 0 var(--heat)
 
 <!-- ============ EXPERTISES ============ -->
 <div data-page="expertises" hidden>
-<section class="band phead"><div class="wrap"><p class="kicker">Expertises techniques et judiciaires</p><h1>Des faits établis, des conclusions qui tiennent</h1><p class="lead">Une installation tombe en panne, un sinistre survient, un chantier tourne au litige : NG Engineering éclaire la décision du juge, de l'assureur ou du maître d'ouvrage, en toute objectivité.</p></div></section>
+<section class="band phead"><div class="wrap phimg"><div><p class="kicker">Expertises techniques et judiciaires</p><h1>Des faits établis, des conclusions qui tiennent</h1><p class="lead">Une installation tombe en panne, un sinistre survient, un chantier tourne au litige : NG Engineering éclaire la décision du juge, de l'assureur ou du maître d'ouvrage, en toute objectivité.</p></div><figure class="photo"><img src="expertise.jpg" width="987" height="596" alt="Contrôle par thermographie infrarouge d'un tableau électrique" loading="lazy"></figure></div></section>
 <section class="band exp">
   <div class="wrap">
     <div>

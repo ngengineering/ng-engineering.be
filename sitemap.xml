@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ng-engineering.be/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://ng-engineering.be/a-propos/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://ng-engineering.be/techniques-speciales/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://ng-engineering.be/energie/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://ng-engineering.be/expertises/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://ng-engineering.be/contact/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://ng-engineering.be/mentions-legales/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
